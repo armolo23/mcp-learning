@@ -1,0 +1,29 @@
+{
+  "name": "filesystem-mcp-server",
+  "version": "0.1.0",
+  "description": "Sandboxed filesystem MCP server in TypeScript",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "filesystem-mcp-server": "dist/index.js"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "clean": "rm -rf dist"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.6.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.0"
+  }
+}

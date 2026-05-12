@@ -1,0 +1,13 @@
+node_modules
+dist
+.git
+.github
+.vscode
+tests
+docs
+evals
+*.md
+.env*
+notes.db
+notes.db-shm
+notes.db-wal

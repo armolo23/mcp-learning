@@ -1,0 +1,19 @@
+[project]
+name = "hello-mcp"
+version = "0.1.0"
+description = "Minimal MCP server example in Python using FastMCP"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp[cli]>=1.0.0",
+    "pydantic>=2.5",
+]
+
+[project.scripts]
+hello-mcp = "server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]

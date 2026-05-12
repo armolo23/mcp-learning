@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Evaluations for notes-mcp-server.
+
+  Each question is independent. The harness should seed the database with a
+  known fixture (see seed-evals.ts, not included here) before running. The
+  model is given access to read-only tools (notes_search, notes_get,
+  notes_list_tags) and is expected to answer using only those.
+
+  Run with your eval harness of choice (anthropic-eval, promptfoo, custom).
+-->
+<evaluation>
+  <qa_pair>
+    <question>How many notes have the tag "work"?</question>
+    <answer>5</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>What is the title of note number 3?</question>
+    <answer>Postgres tuning</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which tag appears most often across all notes?</question>
+    <answer>work</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>How many notes mention the word "deploy" in their body or title?</question>
+    <answer>2</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>What is the ID of the most recently updated note with the tag "urgent"?</question>
+    <answer>12</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which note has the longest body? Return its ID.</question>
+    <answer>7</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>How many distinct tags are in use across all notes?</question>
+    <answer>8</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Across notes tagged "meeting", which one was created first? Return its ID.</question>
+    <answer>4</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>How many notes have both the tag "work" and the tag "urgent"?</question>
+    <answer>2</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which note number contains the phrase "rate limit"?</question>
+    <answer>9</answer>
+  </qa_pair>
+</evaluation>
